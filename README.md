@@ -51,7 +51,7 @@
 
 > 📦 157.2 kB Used in GitHub's Storage 
  > 
-> 🏆 113 Contributions in the Year 2026
+> 🏆 114 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -107,11 +107,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Java** 
 
 ```text
-Java                     6 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
-Rust                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Vue                      3 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-CSS                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Java                     6 repos             ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+Rust                     5 repos             ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
+Vue                      3 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+CSS                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
 ```
 
 
@@ -121,5 +121,5 @@ CSS                      2 repos             ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/suq-weer/suq-weer/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 23:16:17 UTC
+ Last Updated on 29/12/2026 20:41:10 UTC
 <!--END_SECTION:waka-->
